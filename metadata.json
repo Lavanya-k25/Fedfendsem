@@ -1,0 +1,7 @@
+{
+  "name": "Copy of OptiNourish",
+  "description": "An AI-powered adaptive nutrition assistant that uses computer vision to track meals and generates personalized health guidance in real-time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
